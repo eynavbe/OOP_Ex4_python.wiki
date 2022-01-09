@@ -8,3 +8,6 @@ And each side of the graph also has a weight - which represents how long it take
 In addition, each agent has a different speed. Once an agent reaches a certain number of points his speed increases.
 The goal of the agents is to catch as many diamonds as possible in the allotted time (between 30 and 120 seconds), as soon as an agent catch a diamond a new diamond appears elsewhere and so he continues to catch diamonds until the end of time. The higher the value of the diamond (its weight) the greater the total score at the end of the game.
 The goal of the game is to finish with the highest possible score.
+
+
+![video_git](https://user-images.githubusercontent.com/93534494/148701980-714d43c5-9330-479b-88e3-fcf971dbd20f.gif)
