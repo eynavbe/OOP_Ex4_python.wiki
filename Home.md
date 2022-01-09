@@ -1,5 +1,5 @@
 Welcome to the OOP_Ex4_python wiki!
-#Rules of the Game:
+# Rules of the Game:
 We are given a certain number of agents and Pokemon at the beginning of the game and we are given a directed and weighted graph that represents a map of a particular geographical area.
 The Pokemon are set in our game to be diamonds. There are 2 different colors of diamonds: a pink color represented a diamond that is on an ascending side, and a white color that represents a diamond that is on a descending side.
 At the beginning of the game the agents will be placed on the vertices of the graph and the diamonds will be placed on the edges of the graph.
